@@ -1,0 +1,8 @@
+node_modules/
+.nuxt/
+.output/
+.agents/
+.claude/
+convex/_generated/
+dist/
+bun.lock
