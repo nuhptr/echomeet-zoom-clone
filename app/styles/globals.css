@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import "./utilities.css";
+
+@theme {
+  --font-sans:
+    "SF Pro Text", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter Variable", "Inter",
+    ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
+  --color-vela-canvas: #ffffff;
+  --color-vela-surface: #ffffff;
+  --color-vela-surface-elevated: #f7f7f7;
+  --color-vela-border: #ebebeb;
+  --color-vela-primary: #1fc16b;
+  --color-vela-primary-hover: #17a359;
+  --color-vela-primary-soft: #ebfbf2;
+  --color-vela-orange: #fa7319;
+  --color-vela-purple: #7d52f4;
+  --color-vela-amber: #f6b51e;
+  --color-vela-success: #1fc16b;
+  --color-vela-danger: #fb3748;
+  --color-vela-text: #171717;
+  --color-vela-text-muted: #5c5c5c;
+  --color-vela-text-subtle: #a3a3a3;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-vela-canvas);
+    color: var(--color-vela-text);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.vela-room-theme {
+  --color-vela-canvas: #0e121b;
+  --color-vela-surface: #181b25;
+  --color-vela-surface-elevated: #222530;
+  --color-vela-border: #2b303b;
+  --color-vela-text: #ffffff;
+  --color-vela-text-muted: #99a0ae;
+  --color-vela-text-subtle: #717784;
+}
+
+.cl-rootBox,
+.cl-rootBox * {
+  font-family: var(--font-sans) !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+.cl-headerTitle {
+  letter-spacing: -0.02em !important;
+  font-weight: 600 !important;
+}
