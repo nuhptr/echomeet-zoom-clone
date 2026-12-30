@@ -1,7 +1,7 @@
 import { createError, defineEventHandler, getHeader, getRequestURL, proxyRequest } from "h3";
 import { useRuntimeConfig } from "#imports";
 
-const CLERK_FRONTEND_API_ORIGIN = "https://frontend-api.clerk.services";
+const CLERK_FRONTEND_API_ORIGIN = "https://frontend-api.clerk.dev";
 const CLERK_PROXY_PREFIX = "/__clerk";
 
 /**
