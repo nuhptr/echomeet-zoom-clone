@@ -6,3 +6,5 @@ node_modules/
 convex/_generated/
 dist/
 bun.lock
+
+*.md
